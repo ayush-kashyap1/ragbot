@@ -1,0 +1,24 @@
+.sidebar {
+  @apply w-64 bg-neutral-0 dark:bg-neutral-800 border-r border-neutral-200 dark:border-neutral-700
+         flex flex-col h-screen;
+
+  &__content {
+    @apply flex-1 overflow-y-auto p-2;
+  }
+
+  &__section {
+    @apply mt-6;
+  }
+
+  &__section-header {
+    @apply flex items-center justify-between px-2 mb-2;
+  }
+
+  &__section-title {
+    @apply text-xs font-semibold text-neutral-500 dark:text-neutral-400 uppercase tracking-wider;
+  }
+
+  @media (max-width: 768px) {
+    @apply hidden;
+  }
+}

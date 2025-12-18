@@ -1,0 +1,16 @@
+.empty-state {
+  @apply flex flex-col items-center justify-center h-full p-6 text-center;
+  @apply text-neutral-500 dark:text-neutral-400;
+
+  &__icon {
+    @apply mb-4 text-neutral-400 dark:text-neutral-500;
+  }
+
+  &__title {
+    @apply text-xl font-semibold text-neutral-800 dark:text-neutral-200 mb-2;
+  }
+
+  &__description {
+    @apply max-w-md;
+  }
+}

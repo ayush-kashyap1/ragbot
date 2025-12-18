@@ -1,0 +1,4 @@
+.user-message {
+  @apply max-w-[80%] ml-auto p-4 rounded-2xl bg-primary text-primary-foreground;
+  @apply whitespace-pre-wrap break-words;
+}

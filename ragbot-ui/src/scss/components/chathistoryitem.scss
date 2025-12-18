@@ -1,0 +1,25 @@
+.chat-history-item {
+  @apply flex items-center gap-2 px-3 py-2 rounded-lg
+         text-neutral-700 dark:text-neutral-300
+         hover:bg-neutral-100 dark:hover:bg-neutral-700 transition-colors;
+  @apply cursor-pointer;
+
+  &__icon {
+    @apply text-neutral-500 dark:text-neutral-400;
+  }
+
+  &__title {
+    @apply flex-1 truncate text-sm;
+  }
+
+  &__delete {
+    @apply p-1 rounded-full text-neutral-400 hover:bg-neutral-200
+           dark:hover:bg-neutral-600 hover:text-neutral-600
+           dark:hover:text-neutral-300 transition-colors;
+    @apply opacity-0 group-hover:opacity-100;
+  }
+
+  &:hover &__delete {
+    @apply opacity-100;
+  }
+}

@@ -1,0 +1,106 @@
+.file-library-modal {
+  @apply fixed inset-0 z-50;
+
+  &__backdrop {
+    @apply absolute inset-0 bg-overlay;
+  }
+
+  &__content {
+    @apply relative mx-4 my-8 max-w-2xl w-full bg-neutral-0 dark:bg-neutral-800
+           rounded-xl shadow-xl max-h-[80vh] flex flex-col;
+    @apply md:mx-auto;
+
+    @media (max-width: 640px) {
+      @apply mx-2;
+    }
+  }
+
+  &__header {
+    @apply flex items-center justify-between p-4 border-b border-neutral-200 dark:border-neutral-700;
+  }
+
+  &__header-content {
+    @apply flex items-center gap-2;
+  }
+
+  &__header-icon {
+    @apply text-primary;
+  }
+
+  &__header-title {
+    @apply text-lg font-semibold text-neutral-900 dark:text-neutral-100;
+  }
+
+  &__close {
+    @apply p-1.5 rounded-full text-neutral-500 hover:bg-neutral-200
+           dark:hover:bg-neutral-700 hover:text-neutral-700
+           dark:hover:text-neutral-300 transition-colors;
+  }
+
+  &__body {
+    @apply flex-1 overflow-hidden p-4;
+  }
+
+  &__loading,
+  &__empty {
+    @apply flex items-center justify-center h-32 text-neutral-500 dark:text-neutral-400;
+  }
+
+  &__controls {
+    @apply flex flex-wrap items-center justify-between gap-2 mb-4 p-2 bg-neutral-50 dark:bg-neutral-900
+           rounded-lg;
+  }
+
+  &__control-btn {
+    @apply px-3 py-1 text-sm bg-neutral-200 dark:bg-neutral-700
+           rounded-md text-neutral-700 dark:text-neutral-300
+           hover:bg-neutral-300 dark:hover:bg-neutral-600 transition-colors;
+  }
+
+  &__count {
+    @apply text-sm font-medium text-neutral-700 dark:text-neutral-300;
+  }
+
+  &__list {
+    @apply space-y-2 max-h-96 overflow-y-auto pr-1;
+      scrollbar-width: thin;
+      scrollbar-color: #d4d4d8 transparent;
+
+        &::-webkit-scrollbar {
+        width: 6px;
+      }
+
+      &::-webkit-scrollbar-track {
+        background: transparent;
+      }
+
+      &::-webkit-scrollbar-thumb {
+        background-color: #d4d4d8;
+      }
+  }
+
+    .dark & {
+    scrollbar-color: #52525b transparent;
+
+      &::-webkit-scrollbar-thumb {
+      background-color: #52525b;
+
+    }
+  }
+
+  &__footer {
+    @apply flex gap-3 p-4 border-t border-neutral-200 dark:border-neutral-700;
+  }
+
+  &__cancel-btn {
+    @apply flex-1 px-4 py-2 rounded-lg border border-neutral-300 dark:border-neutral-600
+           text-neutral-700 dark:text-neutral-300
+           hover:bg-neutral-100 dark:hover:bg-neutral-700 transition-colors;
+  }
+
+  &__apply-btn {
+    @apply flex-1 px-4 py-2 rounded-lg bg-primary text-primary-foreground
+           hover:bg-primary-hover active:bg-primary-active transition-colors;
+    @apply disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+}

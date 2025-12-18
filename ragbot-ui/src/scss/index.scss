@@ -1,0 +1,13 @@
+@use "pages/index" as index;
+@use "components/index" as index1;
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+body {
+  font-family: system-ui, sans-serif;
+}
+
+

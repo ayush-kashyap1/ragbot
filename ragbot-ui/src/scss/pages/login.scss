@@ -1,0 +1,75 @@
+.login-page {
+  @apply min-h-screen flex items-center justify-center bg-primary-subtle dark:bg-neutral-900 p-4;
+  background-image: url("/bg-img.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  &__container {
+    @apply w-full max-w-sm bg-neutral-0 dark:bg-neutral-800 rounded-xl shadow-lg p-6 sm:p-8;
+  }
+
+  &__header {
+    @apply mb-8 text-center;
+  }
+
+  &__title {
+    @apply text-2xl font-bold text-neutral-900 dark:text-neutral-100 mb-2;
+  }
+
+  &__subtitle {
+    @apply text-neutral-600 dark:text-neutral-400 text-sm;
+  }
+
+  &__register-link {
+    @apply text-primary hover:underline transition-colors;
+  }
+
+  &__form {
+    @apply space-y-5;
+  }
+
+  &__input-group {
+    @apply space-y-1.5;
+  }
+
+  &__label {
+    @apply block text-sm font-medium text-neutral-800 dark:text-neutral-200;
+  }
+
+  &__input-wrapper {
+    @apply relative;
+  }
+
+  &__input-icon {
+    @apply absolute left-3 top-1/2 -translate-y-1/2 text-neutral-400 pointer-events-none;
+  }
+
+  &__input {
+    @apply w-full pl-10 pr-4 py-2.5 rounded-lg border border-neutral-300 dark:border-neutral-600
+           bg-neutral-0 dark:bg-neutral-700 text-neutral-900 dark:text-neutral-100
+           focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent
+           transition-colors;
+    @apply placeholder:text-neutral-400 dark:placeholder:text-neutral-500;
+
+    &:disabled {
+      @apply bg-neutral-100 dark:bg-neutral-600 cursor-not-allowed;
+    }
+  }
+
+  &__toggle-password {
+    @apply absolute right-3 top-1/2 -translate-y-1/2 text-neutral-500 hover:text-neutral-700
+           dark:text-neutral-400 dark:hover:text-neutral-200 transition-colors;
+  }
+
+  &__error {
+    @apply text-sm text-error mt-1;
+  }
+
+  &__submit-btn {
+    @apply w-full py-2.5 px-4 bg-primary hover:bg-primary-hover active:bg-primary-active
+           text-primary-foreground font-medium rounded-lg shadow-sm transition-all
+           focus:outline-none focus:ring-2 focus:ring-focus focus:ring-offset-2
+           disabled:opacity-70 disabled:cursor-not-allowed;
+  }
+}

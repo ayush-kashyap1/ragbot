@@ -1,0 +1,53 @@
+
+.chat-page__error-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: rgba(0, 0, 0, 0.05);
+  backdrop-filter: blur(2px);
+}
+
+.chat-page__error {
+  @apply flex flex-col items-center text-center p-6 rounded-2xl;
+  @apply bg-neutral-50 dark:bg-neutral-900;
+  @apply text-neutral-800 dark:text-neutral-200;
+
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.chat-page__error p {
+  @apply mb-6 text-lg;
+}
+
+.chat-page__error-actions {
+  @apply flex gap-4;
+}
+
+.chat-page__retry-btn,
+.chat-page__cancel-btn {
+  @apply px-5 py-2.5 rounded-lg font-medium transition-colors;
+}
+
+.chat-page__retry-btn {
+  @apply bg-primary text-primary-foreground hover:bg-primary-hover;
+}
+
+.chat-page__cancel-btn {
+  @apply border border-neutral-300 dark:border-neutral-600
+         text-neutral-700 dark:text-neutral-300
+         hover:bg-neutral-100 dark:hover:bg-neutral-800;
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

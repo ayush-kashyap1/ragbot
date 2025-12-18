@@ -1,0 +1,20 @@
+.selected-file-pill {
+  @apply inline-flex items-center gap-2 px-2.5 py-1.5 rounded-full
+         bg-neutral-200 dark:bg-neutral-700 text-neutral-800 dark:text-neutral-200
+         text-sm max-w-[160px];
+
+  &__icon {
+    @apply flex-shrink-0;
+  }
+
+  &__name {
+    @apply truncate;
+  }
+
+  &__remove {
+    @apply flex-shrink-0 ml-1 p-0.5 rounded-full text-neutral-500
+           hover:bg-neutral-300 dark:hover:bg-neutral-600
+           hover:text-neutral-700 dark:hover:text-neutral-300
+           transition-colors;
+  }
+}

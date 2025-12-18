@@ -1,0 +1,7 @@
+.chat-history-list {
+  @apply mt-2 space-y-1;
+}
+
+.chat-history-list__empty {
+  @apply px-3 py-2 text-sm text-neutral-500 dark:text-neutral-400;
+}

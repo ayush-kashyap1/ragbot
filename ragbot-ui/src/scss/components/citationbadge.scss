@@ -1,0 +1,34 @@
+.citation-badge {
+  @apply relative inline-flex items-center gap-1 px-2 py-1 rounded-full
+         bg-neutral-200 dark:bg-neutral-700 text-neutral-700 dark:text-neutral-300
+         text-xs cursor-pointer transition-colors;
+  @apply hover:bg-neutral-300 dark:hover:bg-neutral-600;
+
+  &__icon {
+    @apply flex-shrink-0;
+  }
+
+  &__filename {
+    @apply truncate max-w-[120px];
+  }
+
+  &__popover {
+    @apply absolute bottom-full left-1/2 mb-2 z-10 w-64;
+    transform: translateX(-50%);
+
+    &-content {
+      @apply p-3 rounded-lg bg-neutral-0 dark:bg-neutral-800 border border-neutral-200 dark:border-neutral-700
+             shadow-lg text-sm;
+    }
+
+    &-filename {
+      @apply font-medium text-neutral-900 dark:text-neutral-100 mb-1;
+      @apply truncate;
+    }
+
+    &-snippet {
+      @apply text-neutral-700 dark:text-neutral-300;
+      @apply whitespace-pre-wrap break-words;
+    }
+  }
+}

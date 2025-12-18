@@ -1,0 +1,13 @@
+.chat-layout {
+  @apply flex h-screen bg-neutral-100 dark:bg-neutral-900;
+
+  &__main {
+    @apply flex-1 flex flex-col;
+  }
+
+  @media (max-width: 768px) {
+    &__sidebar {
+      @apply hidden;
+    }
+  }
+}

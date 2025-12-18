@@ -1,0 +1,5 @@
+.upload-files-button {
+  @apply p-1.5 rounded-md text-neutral-500 hover:bg-neutral-200
+         dark:hover:bg-neutral-700 hover:text-neutral-700
+         dark:hover:text-neutral-300 transition-colors;
+}

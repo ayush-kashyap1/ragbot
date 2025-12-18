@@ -1,0 +1,33 @@
+.file-item {
+  @apply flex items-center gap-3 p-3 rounded-lg border border-neutral-200 dark:border-neutral-700
+         bg-neutral-0 dark:bg-neutral-800 transition-colors;
+  @apply hover:bg-neutral-50 dark:hover:bg-neutral-700 cursor-pointer;
+
+  &__checkbox {
+    @apply sr-only;
+
+    &:checked + .file-item__icon {
+      @apply text-primary;
+    }
+
+    &:checked ~ .file-item__info .file-item__name {
+      @apply text-primary;
+    }
+  }
+
+  &__icon {
+    @apply text-neutral-500 dark:text-neutral-400 flex-shrink-0;
+  }
+
+  &__info {
+    @apply flex-1 min-w-0;
+  }
+
+  &__name {
+    @apply font-medium text-neutral-900 dark:text-neutral-100 truncate;
+  }
+
+  &__meta {
+    @apply text-xs text-neutral-500 dark:text-neutral-400;
+  }
+}

@@ -1,0 +1,26 @@
+.file-library-section {
+  @apply space-y-1 mt-1;
+}
+
+.file-library-section__loading,
+.file-library-section__empty {
+  @apply px-3 py-2 text-sm text-neutral-500 dark:text-neutral-400;
+}
+
+.file-library-section__item {
+  @apply flex items-center gap-2 px-3 py-1.5 rounded-lg
+         text-neutral-600 dark:text-neutral-400
+         hover:bg-neutral-100 dark:hover:bg-neutral-700 transition-colors;
+}
+
+.file-library-section__icon {
+  @apply text-neutral-500 dark:text-neutral-400;
+}
+
+.file-library-section__name {
+  @apply truncate text-sm;
+}
+
+.file-library-section__more {
+  @apply px-3 py-1.5 text-xs text-neutral-500 dark:text-neutral-400 italic;
+}

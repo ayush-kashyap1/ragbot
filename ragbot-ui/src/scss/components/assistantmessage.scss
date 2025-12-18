@@ -1,0 +1,12 @@
+.assistant-message {
+  @apply max-w-[80%] mr-auto;
+
+  &__content {
+    @apply p-4 rounded-2xl bg-neutral-0 dark:bg-neutral-800 text-neutral-900 dark:text-neutral-100;
+    @apply whitespace-pre-wrap break-words;
+  }
+
+  &__citations {
+    @apply flex flex-wrap gap-2 mt-3 pl-4;
+  }
+}

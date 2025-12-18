@@ -1,0 +1,29 @@
+.sidebar-header {
+  @apply p-4 border-b border-neutral-200 dark:border-neutral-700;
+
+  &__user {
+    @apply flex items-center gap-3;
+  }
+
+  &__avatar {
+    @apply w-8 h-8 rounded-full bg-primary flex items-center justify-center
+           text-primary-foreground text-sm;
+  }
+
+  &__user-info {
+    @apply min-w-0;
+  }
+
+  &__user-name {
+    @apply font-medium text-neutral-900 dark:text-neutral-100 truncate;
+  }
+
+  &__user-email {
+    @apply text-xs text-neutral-500 dark:text-neutral-400 truncate;
+  }
+
+  &__logout {
+    @apply ml-auto p-1.5 text-neutral-500 hover:text-neutral-700
+           dark:hover:text-neutral-300 transition-colors;
+  }
+}
